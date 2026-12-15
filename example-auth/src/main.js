@@ -1,3 +1,4 @@
+import { mount } from 'svelte'
 import App from './App.svelte'
 import 'appwrite'
 
@@ -7,7 +8,7 @@ appwrite
   .setEndpoint('http://localhost/v1') // Set only when using self-hosted solution
   .setProject('ProjectID')
 
-const app = new App({
+const app = mount(App, {
   target: document.body,
   props: {
     appwrite: appwrite
