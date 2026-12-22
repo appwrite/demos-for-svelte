@@ -17,7 +17,7 @@
     "svelte": "^5.0.0"
   },
   "dependencies": {
-    "appwrite": "^1.1.0",
+    "appwrite": "^30.0.0",
     "sirv-cli": "^1.0.0"
   }
 }
